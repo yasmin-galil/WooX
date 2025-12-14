@@ -1,0 +1,335 @@
+{
+  "chalets": [
+    {
+      "id":1,
+      "name":"Beachfront Ocean Chalet",
+      "country":"Greece",
+      "city":"Crete",
+      "price":250,
+      "rating":4.8,
+      "type":"Beach",
+      "image":"https://cdn.pixabay.com/photo/2015/12/13/13/21/beach-front-1091089_1280.jpg",
+      "description":"Luxury beachfront chalet in Crete with 2 bedrooms and 2 bathrooms. Features a spacious living area, fully equipped kitchen, and a terrace overlooking the ocean. Perfect for couples or small families, with easy access to water sports and beach activities."
+    },
+    {
+      "id":2,
+      "name":"Sunset Beach House",
+      "country":"Spain",
+      "city":"Costa Brava",
+      "price":230,
+      "rating":4.7,
+      "type":"Beach",
+      "image":"https://cdn.pixabay.com/photo/2021/05/29/15/40/mallorca-6293675_1280.jpg",
+      "description":"Cozy beach house in Costa Brava with 2 bedrooms and 1 bathroom. Enjoy stunning sunset views from the private terrace. Fully equipped kitchen, outdoor seating, and ideal for romantic getaways or small groups."
+    },
+    {
+      "id":3,
+      "name":"Mediterranean Sea Chalet",
+      "country":"Turkey",
+      "city":"Antalya",
+      "price":210,
+      "rating":4.6,
+      "type":"Beach",
+      "image":"https://cdn.pixabay.com/photo/2023/01/19/17/03/antalya-7729741_1280.jpg",
+      "description":"Charming Mediterranean chalet in Antalya with 3 bedrooms and 2 bathrooms. Includes a living room with sea view, fully equipped kitchen, and balcony. Perfect for family vacations with nearby beaches and local dining options."
+    },
+    {
+      "id":4,
+      "name":"Tropical Beach Cottage",
+      "country":"Thailand",
+      "city":"Phuket",
+      "price":200,
+      "rating":4.5,
+      "type":"Beach",
+      "image":"https://cdn.pixabay.com/photo/2018/09/11/07/35/resort-3668793_1280.jpg",
+      "description":"Tropical beach cottage in Phuket with 1 bedroom and 1 bathroom. Features a cozy living space, small kitchenette, and balcony with ocean views. Ideal for a peaceful getaway and beach relaxation."
+    },
+    {
+      "id":5,
+      "name":"Sea View Beach Chalet",
+      "country":"Egypt",
+      "city":"Hurghada",
+      "price":180,
+      "rating":4.4,
+      "type":"Beach",
+      "image":"https://cdn.pixabay.com/photo/2020/01/28/19/47/egypt-4800826_1280.jpg",
+      "description":"Sea view chalet in Hurghada with 2 bedrooms and 1 bathroom. Offers a spacious living room, kitchen, and terrace facing the Red Sea. Perfect for families and beach lovers."
+    },
+    {
+      "id":6,
+      "name":"Alpine Snow Chalet",
+      "country":"Switzerland",
+      "city":"Zermatt",
+      "price":300,
+      "rating":4.9,
+      "type":"Mountain",
+      "image":"https://cdn.pixabay.com/photo/2019/02/22/16/44/snow-4013940_1280.jpg",
+      "description":"Luxury alpine chalet in Zermatt with 4 bedrooms and 3 bathrooms. Includes a fireplace, fully equipped kitchen, and panoramic mountain views. Perfect for winter sports enthusiasts and large families."
+    },
+    {
+      "id":7,
+      "name":"Forest Mountain Lodge",
+      "country":"Canada",
+      "city":"Banff",
+      "price":260,
+      "rating":4.8,
+      "type":"Mountain",
+      "image":"https://cdn.pixabay.com/photo/2016/02/15/16/48/hut-1201551_1280.jpg",
+      "description":"Mountain lodge surrounded by forest in Banff with 3 bedrooms and 2 bathrooms. Features a wooden deck, cozy living room, and full kitchen. Ideal for hiking, nature walks, and peaceful retreats."
+    },
+    {
+      "id":8,
+      "name":"Highland Cabin Retreat",
+      "country":"Scotland",
+      "city":"Highlands",
+      "price":240,
+      "rating":4.7,
+      "type":"Mountain",
+      "image":"https://cdn.pixabay.com/photo/2017/07/11/19/40/shack-2494782_1280.jpg",
+      "description":"Cabin in the Scottish Highlands with 2 bedrooms and 1 bathroom. Enjoy scenic mountain views from the deck. Includes a kitchenette and living area. Perfect for a quiet and relaxing escape."
+    },
+    {
+      "id":9,
+      "name":"Alps Cottage",
+      "country":"Austria",
+      "city":"Tyrol",
+      "price":280,
+      "rating":4.7,
+      "type":"Mountain",
+      "image":"https://cdn.pixabay.com/photo/2021/04/22/12/35/cliff-6198911_1280.jpg",
+      "description":"Charming Alps cottage in Tyrol with 3 bedrooms and 2 bathrooms. Features a fireplace, balcony with mountain views, and fully equipped kitchen. Great for hiking, skiing, and winter holidays."
+    },
+    {
+      "id":10,
+      "name":"Woodland Mountain Chalet",
+      "country":"Norway",
+      "city":"Fjord",
+      "price":270,
+      "rating":4.8,
+      "type":"Mountain",
+      "image":"https://cdn.pixabay.com/photo/2019/12/11/12/00/mountain-4688203_1280.jpg",
+      "description":"Woodland chalet in Norway with 3 bedrooms and 2 bathrooms. Enjoy serene forest views, a fully equipped kitchen, and a cozy living space. Perfect for nature lovers and outdoor adventures."
+    },
+    {
+      "id":11,
+      "name":"Desert Sunset Cabin",
+      "country":"UAE",
+      "city":"Dubai Desert",
+      "price":220,
+      "rating":4.5,
+      "type":"Desert",
+      "image":"https://cdn.pixabay.com/photo/2022/09/25/19/50/seaside-cabins-7479085_1280.jpg",
+      "description":"Desert cabin in Dubai with 1 bedroom and 1 bathroom. Features a terrace for sunset views, small kitchenette, and lounge area. Ideal for desert adventures and stargazing experiences."
+    },
+    {
+      "id":12,
+      "name":"Sahara Sand Lodge",
+      "country":"Morocco",
+      "city":"Erg Chebbi",
+      "price":195,
+      "rating":4.4,
+      "type":"Desert",
+      "image":"https://cdn.pixabay.com/photo/2020/03/09/04/00/desert-4914351_1280.jpg",
+      "description":"Sahara lodge in Erg Chebbi with 2 bedrooms and 1 bathroom. Offers cozy living space, outdoor seating, and easy access to desert dunes. Perfect for exploration and adventure seekers."
+    },
+    {
+      "id":13,
+      "name":"Desert Oasis Chalet",
+      "country":"Egypt",
+      "city":"White Desert",
+      "price":210,
+      "rating":4.6,
+      "type":"Desert",
+      "image":"https://cdn.pixabay.com/photo/2017/05/27/22/33/morocco-2349647_1280.jpg",
+      "description":"Oasis chalet in Egypt's White Desert with 2 bedrooms and 1 bathroom. Includes a terrace, kitchen, and lounge area. Perfect for desert exploration and unique natural landscapes."
+    },
+    {
+      "id":14,
+      "name":"Red Dunes Cabin",
+      "country":"USA",
+      "city":"Arizona Desert",
+      "price":205,
+      "rating":4.5,
+      "type":"Desert",
+      "image":"https://cdn.pixabay.com/photo/2012/07/06/00/45/native-51535_1280.jpg",
+      "description":"Cabin in Arizona Desert with 2 bedrooms and 1 bathroom. Features deck with red dune views, cozy living space, and kitchenette. Ideal for photography, desert adventure, and relaxation."
+    },
+    {
+      "id":15,
+      "name":"Golden Desert Lodge",
+      "country":"Saudi Arabia",
+      "city":"AlUla",
+      "price":230,
+      "rating":4.7,
+      "type":"Desert",
+      "image":"https://cdn.pixabay.com/photo/2020/03/01/12/38/namibia-4892726_1280.jpg",
+      "description":"Luxury desert lodge in AlUla with 2 bedrooms and 2 bathrooms. Offers panoramic desert views, outdoor seating, and fully equipped kitchen. Perfect for exploring historical sites and desert landscapes."
+    },
+    {
+      "id":16,
+      "name":"Forest Cabin Hidden",
+      "country":"Finland",
+      "city":"Lapland Forest",
+      "price":240,
+      "rating":4.7,
+      "type":"Forest",
+      "image":"https://cdn.pixabay.com/photo/2020/05/24/00/07/meadow-5211846_1280.jpg",
+      "description":"Hidden forest cabin in Lapland with 1 bedroom and 1 bathroom. Cozy interior with kitchenette and outdoor terrace. Ideal for solitude, nature walks, and relaxing getaway."
+    },
+    {
+      "id":17,
+      "name":"Greenwood Tree House",
+      "country":"USA",
+      "city":"Oregon Forest",
+      "price":225,
+      "rating":4.6,
+      "type":"Forest",
+      "image":"https://cdn.pixabay.com/photo/2023/08/19/08/26/house-8200038_1280.jpg",
+      "description":"Treehouse in Oregon forest with 2 bedrooms and 1 bathroom. Features unique elevated design, kitchenette, and balcony. Perfect for families and nature enthusiasts."
+    },
+    {
+      "id":18,
+      "name":"Pine Ridge Cabin",
+      "country":"Sweden",
+      "city":"Småland Woods",
+      "price":235,
+      "rating":4.7,
+      "type":"Forest",
+      "image":"https://cdn.pixabay.com/photo/2023/08/12/04/24/mabry-mill-8184715_1280.jpg",
+      "description":"Pine forest cabin in Småland with 3 bedrooms and 2 bathrooms. Includes living area, full kitchen, and outdoor terrace. Ideal for hiking, nature activities, and peaceful retreats."
+    },
+    {
+      "id":19,
+      "name":"Hidden Forest Chalet",
+      "country":"Japan",
+      "city":"Yakushima",
+      "price":250,
+      "rating":4.8,
+      "type":"Forest",
+      "image":"https://cdn.pixabay.com/photo/2017/06/26/18/37/lake-2444728_1280.jpg",
+      "description":"Hidden forest chalet in Yakushima with 2 bedrooms and 1 bathroom. Cozy living space, fully equipped kitchen, and terrace. Perfect for exploring lush nature and wildlife."
+    },
+    {
+      "id":20,
+      "name":"Cedarwood Retreat",
+      "country":"Canada",
+      "city":"Quebec Forest",
+      "price":245,
+      "rating":4.7,
+      "type":"Forest",
+      "image":"https://cdn.pixabay.com/photo/2017/09/29/06/17/azuridge-2798064_1280.jpg",
+      "description":"Cedarwood retreat in Quebec forest with 3 bedrooms and 2 bathrooms. Features fireplace, living room, full kitchen, and outdoor seating. Ideal for relaxation and nature immersion."
+    },
+    {
+      "id":21,
+      "name":"Snowy Winter Chalet",
+      "country":"Canada",
+      "city":"Quebec",
+      "price":280,
+      "rating":4.9,
+      "type":"Snow",
+      "image":"https://cdn.pixabay.com/photo/2016/02/03/22/32/snow-1178278_1280.jpg",
+      "description":"Snowy chalet in Quebec with 4 bedrooms and 3 bathrooms. Fireplace, full kitchen, and panoramic winter views. Perfect for family ski trips and winter vacations."
+    },
+    {
+      "id":22,
+      "name":"Frosty Pine Cabin",
+      "country":"Sweden",
+      "city":"Åre",
+      "price":265,
+      "rating":4.8,
+      "type":"Snow",
+      "image":"https://cdn.pixabay.com/photo/2022/03/28/20/50/cabin-7098318_1280.jpg",
+      "description":"Frosty pine cabin in Åre with 3 bedrooms and 2 bathrooms. Cozy living room, equipped kitchen, and balcony with snowy mountain views. Ideal for skiing and winter adventures."
+    },
+    {
+      "id":23,
+      "name":"Crystal Snow Lodge",
+      "country":"Norway",
+      "city":"Lofoten",
+      "price":275,
+      "rating":4.9,
+      "type":"Snow",
+      "image":"https://cdn.pixabay.com/photo/2022/01/13/07/06/house-6934544_1280.jpg",
+      "description":"Crystal snow lodge in Lofoten with 3 bedrooms and 2 bathrooms. Offers stunning fjord views, fireplace, and full kitchen. Perfect for winter relaxation and nature photography."
+    },
+    {
+      "id":24,
+      "name":"Icefield Chalet",
+      "country":"Finland",
+      "city":"Lapland",
+      "price":290,
+      "rating":4.9,
+      "type":"Snow",
+      "image":"https://cdn.pixabay.com/photo/2018/11/30/13/33/northern-lights-3847784_1280.jpg",
+      "description":"Icefield chalet in Lapland with 4 bedrooms and 3 bathrooms. Features fireplace, fully equipped kitchen, and terrace with snowy landscapes. Ideal for luxury winter retreats and adventures."
+    },
+    {
+      "id":25,
+      "name":"Nordic Winter Cabin",
+      "country":"Iceland",
+      "city":"Reykjavik",
+      "price":270,
+      "rating":4.8,
+      "type":"Snow",
+      "image":"https://cdn.pixabay.com/photo/2016/02/10/07/12/evening-1191187_1280.jpg",
+      "description":"Nordic winter cabin in Reykjavik with 3 bedrooms and 2 bathrooms. Modern design, fully equipped kitchen, and terrace with scenic winter views. Perfect for Icelandic winter experiences."
+    },
+    {
+      "id":26,
+      "name":"Cozy Countryside Chalet",
+      "country":"France",
+      "city":"Provence",
+      "price":215,
+      "rating":4.6,
+      "type":"Countryside",
+      "image":"https://cdn.pixabay.com/photo/2017/12/03/17/30/alley-2995354_1280.jpg",
+      "description":"Cozy countryside chalet in Provence with 2 bedrooms and 1 bathroom. Includes garden, living area, and small kitchen. Ideal for relaxation and enjoying the French countryside."
+    },
+    {
+      "id":27,
+      "name":"Vineyard View Cottage",
+      "country":"Italy",
+      "city":"Tuscany",
+      "price":225,
+      "rating":4.7,
+      "type":"Countryside",
+      "image":"https://cdn.pixabay.com/photo/2018/10/19/00/08/vineyard-3757669_1280.jpg",
+      "description":"Vineyard view cottage in Tuscany with 2 bedrooms and 1 bathroom. Features terrace overlooking vineyards, living room, and kitchenette. Perfect for romantic getaways and wine tours."
+    },
+    {
+      "id":28,
+      "name":"Riverbank Chalet",
+      "country":"USA",
+      "city":"Colorado",
+      "price":235,
+      "rating":4.7,
+      "type":"Countryside",
+      "image":"https://cdn.pixabay.com/photo/2017/08/10/18/33/chalet-2626127_1280.jpg",
+      "description":"Chalet on the riverbank in Colorado with 3 bedrooms and 2 bathrooms. Living area, fully equipped kitchen, and deck with river views. Ideal for fishing, hiking, and relaxing retreats."
+    },
+    {
+      "id":29,
+      "name":"Green Pastures House",
+      "country":"Ireland",
+      "city":"County Kerry",
+      "price":220,
+      "rating":4.6,
+      "type":"Countryside",
+      "image":"https://cdn.pixabay.com/photo/2013/03/30/21/30/england-98088_1280.jpg",
+      "description":"House in green pastures of County Kerry with 2 bedrooms and 1 bathroom. Cozy living area, kitchen, and garden. Perfect for a peaceful countryside escape."
+    },
+    {
+      "id":30,
+      "name":"Hilltop Riverside Chalet",
+      "country":"New Zealand",
+      "city":"Queenstown",
+      "price":250,
+      "rating":4.8,
+      "type":"Countryside",
+      "image":"https://cdn.pixabay.com/photo/2021/11/13/12/32/hilltop-6791176_1280.jpg",
+      "description":"Hilltop riverside chalet in Queenstown with 3 bedrooms and 2 bathrooms. Spacious living area, fully equipped kitchen, and terrace with river views. Ideal for family vacations and quiet retreats."
+    }
+  ]
+}
+
